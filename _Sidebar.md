@@ -1,0 +1,15 @@
+**Universal Media Player**
+
+- [Home](Home)
+- [Getting started](Getting-Started)
+- [Devices](Devices)
+  - [UPnP Player](Devices-UPnP-Player)
+    - [Settings](Devices-UPnP-Player-Settings)
+    - [Flowcards](Devices-UPnP-Player-Flowcards)
+      - [Triggers](Devices-UPnP-Player-Flowcards-Triggers)
+      - [Conditions](Devices-UPnP-Player-Flowcards-Conditions)
+      - [Actions](Devices-UPnP-Player-Flowcards-Actions)
+- [All Flow cards](Flows)
+- [Examples](Examples)
+- [Compatibility and timing](Server-Compatibility-and-Timing)
+- [Troubleshooting](Troubleshooting)

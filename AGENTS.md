@@ -1,0 +1,9 @@
+# Universal Media Player Wiki instructions
+
+Follow the shared Wiki instructions at `C:\Users\Qlustrator\.copilot\instructions\homey-wiki.md`.
+
+- Verify the current app source before changing documented behavior. Keep the distinction between browsing a media server and commanding a destination player.
+- Duration is in milliseconds. Finish events use server metadata plus a delay; they are not speaker feedback.
+- Keep the direct-output Advanced Flow example with Finish unchecked. Checking Finish delays output tags, so a downstream destination would start only after the wait.
+- Retain the source-confirmed trigger-filter limitation until the implementation is fixed and validated. Do not present historical trigger-based screenshots as verified current operation.
+- Preserve the eight active custom card pages and compact device/group navigation. Do not document inactive settings screens.
