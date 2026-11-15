@@ -72,6 +72,8 @@ The original [announcement tutorial](https://community.homey.app/t/43481) and [s
 
 They use waiting conditions plus separate URL-forwarding Flows. Their waits are estimates and the current Universal Media Player trigger limitation must be addressed before that route can play sound.
 
+Google Services' [current sound-before-speech guide](https://github.com/Qluster-IT/nl.qluster-it.GoogleServices/wiki/Flow-Examples#play-a-sound-before-speech) explains those trade-offs and the direct-output alternative.
+
 For a simple first test, play the sound using the direct-output example, then test speech independently using [Google Services' speech-device setup](https://github.com/Qluster-IT/nl.qluster-it.GoogleServices/wiki/Device-Text-to-Speech) and [announcement example](https://github.com/Qluster-IT/nl.qluster-it.GoogleServices/wiki/Flow-Examples#play-an-announcement). Do not assume either card confirms that a listener heard the message.
 
 Avoid overlapping file requests on one UPnP Player: a new request clears the previous timer. Exact, interruption-safe announcement sequencing needs separate validation on your real destination.
