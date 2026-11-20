@@ -1,6 +1,6 @@
 # Universal Media Player Wiki instructions
 
-Follow the shared Wiki instructions at `C:\Users\Qlustrator\.copilot\instructions\homey-wiki.md`.
+Before making changes, follow `C:\Users\Qlustrator\.copilot\instructions\homey-wiki.md` for Wiki guidance, `C:\Users\Qlustrator\.copilot\instructions\homey-develop.md` for development and Homey testing, and `C:\Users\Qlustrator\.copilot\instructions\homey-app.md` for relevant app conventions.
 
 - Verify the current app source before changing documented behavior. Keep the distinction between browsing a media server and commanding a destination player.
 - Duration is in milliseconds. Finish events use server metadata plus a delay; they are not speaker feedback.
