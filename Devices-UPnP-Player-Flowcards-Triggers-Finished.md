@@ -1,12 +1,12 @@
 # Finished
 
-[Home](Home) > [Devices](Devices) > [UPnP Player](Devices-UPnP-Player) > [Flowcards](Devices-UPnP-Player-Flowcards) > [Triggers](Devices-UPnP-Player-Flowcards-Triggers) > Finished
+[Home](Home) > [Devices](Devices) > [Media Server](Devices-Media-Server) > [Flowcards](Devices-Media-Server-Flowcards) > [Triggers](Devices-Media-Server-Flowcards-Triggers) > Finished
 
 **Purpose:** report that a single file's estimated duration, plus the configured extra delay, has elapsed. The formatted label is **Finished: Duration done**.
 
 ## Input
 
-Choose the UPnP Player device.
+Choose the Media Server device.
 
 ## Output tags
 

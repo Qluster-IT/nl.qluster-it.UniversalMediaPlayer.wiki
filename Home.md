@@ -9,8 +9,9 @@ Your files stay on your media server. The app browses its library, finds the cur
 | I want to... | Start here |
 | --- | --- |
 | Set up my media server | [Getting started](Getting-Started) |
-| Add a UPnP Player to Homey | [UPnP Player](Devices-UPnP-Player) |
-| Change its address or timing | [Device settings](Devices-UPnP-Player-Settings) |
+| Add a Media Server to Homey | [Media Server](Devices-Media-Server) |
+| Add a speaker or TV that UMP controls directly | [Playback Device](Devices-Playback-Device) |
+| Change a device's address or timing | [Media Server settings](Devices-Media-Server-Settings) |
 | Configure app-level speaker groups | [App settings](App-Settings) |
 | Configure the Media player widget | [Widgets](Widgets) |
 | Play my first sound | [A small Advanced Flow example](Examples#play-one-file-with-advanced-flow) |
@@ -30,10 +31,10 @@ Your files stay on your media server. The app browses its library, finds the cur
 ## How the pieces fit together
 
 ```text
-Media server -> UPnP Player -> file Url -> player app -> sound
+Media server -> Media Server -> file URL -> direct Playback Device or player app -> sound
 ```
 
-The UPnP Player is a library browser and a timed playlist controller, not a direct connection to an arbitrary network speaker. Knowing a speaker's IP address does not make that speaker controllable by this app.
+The Media Server is a library browser and timed playlist controller. A Playback Device is a separate direct target for supported speakers or TVs. Knowing a speaker's IP address does not make every protocol or target controllable.
 
 See [server compatibility and timing](Server-Compatibility-and-Timing) before building long playlists or announcements.
 

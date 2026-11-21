@@ -10,7 +10,7 @@ Contents: [Not found](#my-media-server-is-not-found) · [Empty library](#the-fil
 2. Retry discovery once; the current source collects results after about nine seconds.
 3. Check that Homey and the server can communicate without guest-network isolation or blocked discovery traffic.
 4. Remember that the list contains media servers, not every UPnP speaker.
-5. Check [the current discovery filter](Devices-UPnP-Player#add-a-player). HTTPS locations, hostnames, IPv6, or another advertised device type can be rejected.
+5. Check [the current discovery filter](Devices-Media-Server#add-a-player). HTTPS locations, hostnames, IPv6, or another advertised device type can be rejected.
 
 **Confirm the fix:** your server appears in the pairing list and can be added. Another phone app finding it is helpful evidence, but not proof of this app's compatibility.
 
@@ -62,8 +62,8 @@ Trigger-based examples remain available with this limitation clearly marked. Thi
 
 1. Check the returned **Duration**. Its unit is milliseconds.
 2. If it is 0 or wrong, correct the media server's file metadata or try another known-good file.
-3. Increase [the extra delay](Devices-UPnP-Player-Settings#delay-between-playing-in-ms) if the player starts slowly.
-4. Avoid overlapping requests to the same UPnP Player.
+3. Increase [the extra delay](Devices-Media-Server-Settings#delay-between-playing-in-ms) if the player starts slowly.
+4. Avoid overlapping requests to the same Media Server.
 5. Remember that this app does not receive actual player completion feedback.
 
 **Confirm the improvement:** several manual tests finish in a sensible order. Exact synchronization still depends on the destination, network, and metadata.
@@ -76,7 +76,7 @@ If a waiting card never completes after another request starts, the newer reques
 2. Use a folder containing direct files; nested folders are not gathered recursively.
 3. Reselect the folder if the media server rebuilt its library IDs.
 4. Start with **Normal**, not a random mode.
-5. Review [the current random-mode edge cases](Devices-UPnP-Player-Flowcards-Actions-Start-a-UPnP-folder#timing-and-current-edge-cases).
+5. Review [the folder timing behavior](Devices-UPnP-Player-Flowcards-Actions-Start-a-UPnP-folder#timing-and-current-edge-cases).
 
 **Confirm the fix:** a small ordered test selects every intended file once. A working URL-forwarding route is still required for folder cards to play those files on a destination.
 

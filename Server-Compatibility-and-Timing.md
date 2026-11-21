@@ -6,11 +6,13 @@ Contents: [What the app does](#what-the-app-does) · [Server requirements](#serv
 
 ## What the app does
 
-Universal Media Player browses the media server and returns the server's file URL. It does not convert the audio, upload your music to a cloud music service, or directly control arbitrary DLNA speakers.
+Universal Media Player browses the media server and returns the server's file URL. It can also control a discovered Playback Device directly on supported Sonos, Google Cast, and UPnP/DLNA transports. It does not convert audio or claim support for every speaker or TV.
 
 The destination app and device decide which formats can play. Sonos, Chromecast, a television, and Homey's speaker do not necessarily support the same formats or playback actions.
 
-The [community discussion](https://community.homey.app/t/43450/26) specifically explains that retrieving a URL is different from commanding a DLNA client. A speaker without a suitable Homey app or other controllable URL input is not automatically supported.
+Retrieving a URL is different from commanding a direct transport. A destination needs a compatible protocol and transport capability. A verified destination must still have a reachable URL and supported audio MIME type.
+
+Direct playback preserves the Media Server file's protocol information when the server supplies a matching MIME type and DLNA protocol resource. Otherwise UMP uses a normal HTTP media type description.
 
 ## Server requirements
 
@@ -19,7 +21,7 @@ The [community discussion](https://community.homey.app/t/43450/26) specifically 
 - Media files and library entries returned in a structure the app can read.
 - File URLs reachable by the actual destination, not only by Homey.
 
-Discovery applies a specific [media-server filter](Devices-UPnP-Player#add-a-player). A phone discovering your server does not prove that this app accepts the same advertisement or server endpoint.
+Discovery applies a specific [media-server filter](Devices-Media-Server#add-a-player). A phone discovering your server does not prove that this app accepts the same advertisement or server endpoint.
 
 The 2021 community guide mentions Synology and router-based servers. Later posts report discovery and folder issues, and the developer reported a Synology fix. Treat those reports as history, not a guarantee for every model, firmware, or server.
 
@@ -42,6 +44,25 @@ estimated duration + extra device delay
 This means a slow player, an unavailable URL, a paused destination, or incorrect server metadata can all make the timing differ from what you hear.
 
 When **Finish** is checked on the Advanced Flow action, its output tags arrive after that estimated wait. Leave it unchecked when the next card needs the URL to start the sound.
+
+## Playback targets
+
+Supported target behavior depends on transport capabilities, not only discovery:
+
+- Sonos: transport, volume, grouping, TV and line-in inputs, and source restoration can be supported.
+- Google Cast: compatible receiver media transport can be observed and controlled.
+- UPnP/DLNA: compatible renderer transport, volume, stop, and source behavior may be available.
+- Samsung TV: supported remote and media inputs can be available after pairing permission is granted.
+
+UMP ownership protects direct playback operations. Other UMP playbacks on the same Homey may not replace or change an input owned by a current playback. This is local UMP state, not a cross-Homey lock.
+
+## TV state and announcement power
+
+Ordinary music playback never turns on a TV.
+
+Automatic announcement power is off by default. UMP can switch on only a confirmed-off TV and switch it off afterward only if UMP switched it on and no UMP playback owns it.
+
+Samsung Frame/TV status can be intermittent or unknown. UMP re-reads state and does not turn unknown status into an assumed off state. A Frame that stays in standby may require repeated confirmed standby reads before one remote power-button press.
 
 ## Keep your library private
 
@@ -68,5 +89,5 @@ For a failed browse, include your media-server product, software version, and wh
 ## Next steps
 
 - [Run one-file playback](Examples#play-one-file-with-advanced-flow)
-- [Adjust device delay](Devices-UPnP-Player-Settings#delay-between-playing-in-ms)
+- [Adjust device delay](Devices-Media-Server-Settings#delay-between-playing-in-ms)
 - [Troubleshoot by symptom](Troubleshooting)

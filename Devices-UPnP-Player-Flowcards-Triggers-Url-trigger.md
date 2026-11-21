@@ -1,12 +1,12 @@
 # Url trigger
 
-[Home](Home) > [Devices](Devices) > [UPnP Player](Devices-UPnP-Player) > [Flowcards](Devices-UPnP-Player-Flowcards) > [Triggers](Devices-UPnP-Player-Flowcards-Triggers) > Url trigger
+[Home](Home) > [Devices](Devices) > [Media Server](Devices-Media-Server) > [Flowcards](Devices-Media-Server-Flowcards) > [Triggers](Devices-Media-Server-Flowcards-Triggers) > Url trigger
 
 **Purpose:** provide the selected file's address when a file is requested or a playlist advances. Its formatted label is **Url changed**.
 
 ## Input
 
-Choose the UPnP Player device whose library you use.
+Choose the Media Server device whose library you use.
 
 ## Output tags
 
@@ -26,7 +26,7 @@ The current listener expects an additional identifier that is not a configurable
 
 ## Intended connection
 
-**When:** this UPnP Player's **Url trigger**.<br>
+**When:** this Media Server's **Url trigger**.<br>
 **Then:** your destination app's play-from-URL action, with **Url** connected to its URL field.
 
 The earlier two-Flow connection in [the examples](Examples#trigger-based-flows) shows this route. It is not a workaround for the current filter issue.

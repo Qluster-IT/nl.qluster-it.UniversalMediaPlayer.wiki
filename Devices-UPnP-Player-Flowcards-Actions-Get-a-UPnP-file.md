@@ -1,6 +1,6 @@
 # Get a UPnP file
 
-[Home](Home) > [Devices](Devices) > [UPnP Player](Devices-UPnP-Player) > [Flowcards](Devices-UPnP-Player-Flowcards) > [Actions](Devices-UPnP-Player-Flowcards-Actions) > Get a UPnP file
+[Home](Home) > [Devices](Devices) > [Media Server](Devices-Media-Server) > [Flowcards](Devices-Media-Server-Flowcards) > [Actions](Devices-Media-Server-Flowcards-Actions) > Get a UPnP file
 
 **Purpose:** select a file and request playback through a URL event. The formatted label is **Start playing file [file]**.
 
@@ -8,7 +8,7 @@
 
 | Argument | What to choose |
 | --- | --- |
-| Device | Your UPnP Player. |
+| Device | Your Media Server. |
 | File | A file selected from that device's media-server library. |
 
 There are no direct output tags.

@@ -1,6 +1,6 @@
 # Play a UPnP file: Advanced Flow action
 
-[Home](Home) > [Devices](Devices) > [UPnP Player](Devices-UPnP-Player) > [Flowcards](Devices-UPnP-Player-Flowcards) > [Actions](Devices-UPnP-Player-Flowcards-Actions) > Play a UPnP file
+[Home](Home) > [Devices](Devices) > [Media Server](Devices-Media-Server) > [Flowcards](Devices-Media-Server-Flowcards) > [Actions](Devices-Media-Server-Flowcards-Actions) > Play a UPnP file
 
 **Purpose:** provide a selected file's address and details directly to Advanced Flow. The formatted label is **Playing [file] and finish ([finish])**.
 
@@ -8,7 +8,7 @@
 
 | Argument | What to choose |
 | --- | --- |
-| Device | Your UPnP Player. |
+| Device | Your Media Server. |
 | File | A real file selected from its browsable library. |
 | Finish | Leave unchecked when the next card needs the URL to start playback. |
 
@@ -32,7 +32,7 @@ Starting another file or stopping the player clears the finish timer. A waiting 
 ## Recommended example
 
 1. Add this card to **Then** in Advanced Flow.
-2. Choose your UPnP Player and one short file.
+2. Choose your Media Server and one short file.
 3. Uncheck **Finish**.
 4. Connect the success path to your player app's URL action.
 5. Drag this card's **Url** tag into that action's URL field.

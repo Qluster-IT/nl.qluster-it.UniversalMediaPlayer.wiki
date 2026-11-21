@@ -6,7 +6,7 @@ Contents: [One file](#play-one-file-with-advanced-flow) · [Homey's speaker](#pl
 
 ## Before you start
 
-Add a [UPnP Player](Getting-Started), publish a short known-good sound on its media server, and prepare a destination app that accepts a file URL.
+Add a [Media Server](Getting-Started), publish a short known-good sound on its media server, and prepare a direct [Playback Device](Devices-Playback-Device) or destination app that accepts a file URL.
 
 Use your own library names and destination. `doorbell.mp3` below is a suggested test filename, not a file supplied with this app.
 
@@ -16,7 +16,7 @@ You need Advanced Flow enabled on Homey.
 
 1. Create an Advanced Flow with a Start button for manual testing.
 2. Add Universal Media Player's **Play a UPnP file** action in **Then**, not the similarly named condition.
-3. Choose your UPnP Player, browse to `doorbell.mp3`, and select the actual file.
+3. Choose your Media Server, browse to `doorbell.mp3`, and select the actual file.
 4. Leave **Finish unchecked**.
 5. Add your destination app's play-from-URL action after it.
 6. Connect the first action's success path to the destination action.
@@ -25,7 +25,7 @@ You need Advanced Flow enabled on Homey.
 
 ```text
 Start
-  -> UPnP Player: Play a UPnP file
+  -> Media Server: Play a UPnP file
        File: your selected doorbell.mp3
        Finish: unchecked
   -> Destination: play from URL
@@ -51,6 +51,43 @@ Large split MP3 playback in Music Url Converter can continue after its action fi
 
 The integration is also described in [the developer's announcement tutorial](https://community.homey.app/t/43481) and [community advice about larger sounds](https://community.homey.app/t/47219/6).
 
+## Play directly on a discovered speaker
+
+Use **Play a notification sound** when you want UMP to resolve a Media Server file and send it directly to a supported Playback Device.
+
+1. Add and discover the speaker or TV as a **Playback Device**.
+2. Add a short test file to the Media Server and wait for it to be published.
+3. Create an Advanced Flow with **Play a notification sound** in **Then**.
+4. Choose the Media Server, test file, Playback Device, optional volume, Sonos mode, and completion behavior.
+5. Use **Continue** for immediate Flow continuation or **Wait for completion** if the transport supports restoration and the next action must wait.
+6. Run the Flow without changing a protected speaker or TV state.
+
+**Expected result:** UMP resolves the file and issues a direct transport request. A transport rejection, no audio, or no restoration means the destination or format is outside the verified combination.
+
+Do not use this example for automatic TV power or protected Frame/TV behavior. Automatic power is separate and off by default.
+
+## Use a saved speaker group
+
+Create a named speaker group in **App settings -> Speakers**.
+
+1. Add each available speaker.
+2. Set an optional volume adjustment and maximum volume.
+3. Set automatic power only for a TV member that you explicitly authorize.
+4. Save the group.
+5. Select the group in a notification or direct announcement Flow.
+
+Volume adjustments are percentage points, not percentages of an existing maximum. The configured maximum is a cap.
+
+## Choose Sonos behavior
+
+For Sonos targets:
+
+- **Play Separately** changes no existing Sonos groups.
+- **Play in Sync** temporarily groups selected rooms and restores the previous groups.
+- **Wait for completion** waits for the direct operation and restoration where supported.
+
+The app default follows the Sonos announcement mode saved in App settings.
+
 ## Trigger-based Flows
 
 The trigger-based two-Flow approach uses:
@@ -74,10 +111,10 @@ Google Services' [current sound-before-speech guide](https://github.com/Qluster-
 
 For a simple first test, play the sound using the direct-output example, then test speech independently using [Google Services' speech-device setup](https://github.com/Qluster-IT/nl.qluster-it.GoogleServices/wiki/Device-Text-to-Speech) and [announcement example](https://github.com/Qluster-IT/nl.qluster-it.GoogleServices/wiki/Flow-Examples#play-an-announcement). Do not assume either card confirms that a listener heard the message.
 
-Avoid overlapping file requests on one UPnP Player: a new request clears the previous timer. Exact, interruption-safe announcement sequencing needs separate validation on your real destination.
+Avoid overlapping file requests on one Media Server: a new request clears the previous timer. Exact, interruption-safe announcement sequencing needs separate validation on your real destination.
 
 ## Next steps
 
 - [Understand duration and finish events](Server-Compatibility-and-Timing#duration-and-finish-events)
-- [Compare all file actions](Devices-UPnP-Player-Flowcards-Actions)
+- [Compare all file actions](Devices-Media-Server-Flowcards-Actions)
 - [Fix a failed test](Troubleshooting)

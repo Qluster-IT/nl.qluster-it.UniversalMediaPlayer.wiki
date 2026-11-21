@@ -1,6 +1,6 @@
 # Get a UPnP file, with a finish message
 
-[Home](Home) > [Devices](Devices) > [UPnP Player](Devices-UPnP-Player) > [Flowcards](Devices-UPnP-Player-Flowcards) > [Actions](Devices-UPnP-Player-Flowcards-Actions) > File with message
+[Home](Home) > [Devices](Devices) > [Media Server](Devices-Media-Server) > [Flowcards](Devices-Media-Server-Flowcards) > [Actions](Devices-Media-Server-Flowcards-Actions) > File with message
 
 **Purpose:** select a file and attach text to its estimated-finish event.
 
@@ -10,7 +10,7 @@ Homey also calls this card **Get a UPnP file**. Choose the variant with **Messag
 
 | Argument | What to enter |
 | --- | --- |
-| Device | Your UPnP Player. |
+| Device | Your Media Server. |
 | File | A file selected from its library. |
 | Message on finish | Text for the Finished event, such as `Doorbell sound ended`. |
 

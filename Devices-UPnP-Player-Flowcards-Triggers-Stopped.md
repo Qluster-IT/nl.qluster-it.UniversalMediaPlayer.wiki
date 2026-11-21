@@ -1,12 +1,12 @@
 # Stopped
 
-[Home](Home) > [Devices](Devices) > [UPnP Player](Devices-UPnP-Player) > [Flowcards](Devices-UPnP-Player-Flowcards) > [Triggers](Devices-UPnP-Player-Flowcards-Triggers) > Stopped
+[Home](Home) > [Devices](Devices) > [Media Server](Devices-Media-Server) > [Flowcards](Devices-Media-Server-Flowcards) > [Triggers](Devices-Media-Server-Flowcards-Triggers) > Stopped
 
 **Purpose:** report that this app stopped its playlist.
 
 ## Input and output
 
-Choose the UPnP Player device. This card has no output tags.
+Choose the Media Server device. This card has no output tags.
 
 ## Behavior
 

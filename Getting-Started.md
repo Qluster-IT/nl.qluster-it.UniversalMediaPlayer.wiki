@@ -19,7 +19,7 @@ Discovery finds media **servers**, not every UPnP-capable speaker. If your speak
 ## 3. Add the library to Homey
 
 1. Install [Universal Media Player](https://homey.app/a/nl.qluster-it.UniversalMediaPlayer/).
-2. In Homey, add a device from this app and choose **UPnP Player**.
+2. In Homey, add a device from this app and choose **Media Server**.
 3. Select your media server from the discovered list.
 4. Give the device a useful name, such as **Music library**.
 
@@ -30,6 +30,8 @@ Version 1.3.0 requires Homey 12.3.0 or newer.
 ## 4. Prepare the destination
 
 Install the Homey app for the speaker or television you want to use. Find its action that plays a file from a URL. Card names vary between player apps; an audio-clip action may behave differently from full-track playback.
+
+For direct UMP playback, add a **Playback Device** instead. It supports discovered Sonos, compatible Google Cast, and UPnP/DLNA speakers or TVs where the source provides the required transport capabilities.
 
 First check that the destination can play a simple file from your server. Universal Media Player does not convert unsupported audio formats.
 
@@ -43,6 +45,6 @@ If nothing plays, check the action's output separately from the destination's pl
 
 ## Next steps
 
-- [Browse files and use the device controls](Devices-UPnP-Player)
-- [Adjust the extra waiting time](Devices-UPnP-Player-Settings)
+- [Browse files and use the Media Server controls](Devices-Media-Server)
+- [Adjust the extra waiting time](Devices-Media-Server-Settings)
 - [Read every available Flow card](Flows)

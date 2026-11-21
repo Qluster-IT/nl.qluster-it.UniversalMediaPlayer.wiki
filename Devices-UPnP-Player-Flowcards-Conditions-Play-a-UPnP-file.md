@@ -1,6 +1,6 @@
 # Play a UPnP file: condition
 
-[Home](Home) > [Devices](Devices) > [UPnP Player](Devices-UPnP-Player) > [Flowcards](Devices-UPnP-Player-Flowcards) > [Conditions](Devices-UPnP-Player-Flowcards-Conditions) > Play a UPnP file
+[Home](Home) > [Devices](Devices) > [Media Server](Devices-Media-Server) > [Flowcards](Devices-Media-Server-Flowcards) > [Conditions](Devices-Media-Server-Flowcards-Conditions) > Play a UPnP file
 
 **Purpose:** select a file and wait for its estimated duration before allowing the Flow to continue. The formatted label is **Playing [file] and finish**.
 
@@ -8,7 +8,7 @@
 
 | Argument | What to choose |
 | --- | --- |
-| Device | Your UPnP Player. |
+| Device | Your Media Server. |
 | File | A real file selected from its browsable library. |
 
 There are no output tags. A completed wait resolves the condition as true; an invalid selection can return false, and other failures can reject the card.

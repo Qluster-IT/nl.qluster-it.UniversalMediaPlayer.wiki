@@ -1,6 +1,6 @@
 # Start a UPnP folder
 
-[Home](Home) > [Devices](Devices) > [UPnP Player](Devices-UPnP-Player) > [Flowcards](Devices-UPnP-Player-Flowcards) > [Actions](Devices-UPnP-Player-Flowcards-Actions) > Start a UPnP folder
+[Home](Home) > [Devices](Devices) > [Media Server](Devices-Media-Server) > [Flowcards](Devices-Media-Server-Flowcards) > [Actions](Devices-Media-Server-Flowcards-Actions) > Start a UPnP folder
 
 **Purpose:** choose a folder and manage a sequence of file requests.
 
@@ -8,7 +8,7 @@
 
 | Argument | What to choose |
 | --- | --- |
-| Device | Your UPnP Player. |
+| Device | Your Media Server. |
 | Folder | Enter a library folder and select **Play this folder**. |
 | Mode | One of the six modes below. |
 
