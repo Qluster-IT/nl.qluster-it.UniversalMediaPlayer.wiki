@@ -12,6 +12,7 @@ Your files stay on your media server. The app browses its library, finds the cur
 | Add a UPnP Player to Homey | [UPnP Player](Devices-UPnP-Player) |
 | Change its address or timing | [Device settings](Devices-UPnP-Player-Settings) |
 | Configure app-level speaker groups | [App settings](App-Settings) |
+| Configure the Media player widget | [Widgets](Widgets) |
 | Play my first sound | [A small Advanced Flow example](Examples#play-one-file-with-advanced-flow) |
 | Understand the different cards | [All Flow cards](Flows) |
 | Play files on Homey's own speaker | [Homey speaker example](Examples#play-on-homeys-own-speaker) |

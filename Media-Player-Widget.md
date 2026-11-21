@@ -1,6 +1,6 @@
 # Media player widget
 
-[Home](Home) > [Devices](Devices) > [UPnP Player](Devices-UPnP-Player) > Media player widget
+[Home](Home) > [Widgets](Widgets) > Media player
 
 The Media player dashboard widget browses and controls a selected UPnP Player. It is available on compatible Homey dashboards.
 

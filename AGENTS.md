@@ -7,3 +7,4 @@ Before making changes, follow `C:\Users\Qlustrator\.copilot\instructions\homey-w
 - Keep the direct-output Advanced Flow example with Finish unchecked. Checking Finish delays output tags, so a downstream destination would start only after the wait.
 - Retain the source-confirmed trigger-filter limitation until the implementation is fixed and validated. Do not present trigger-based screenshots as verified current operation.
 - Preserve the eight active custom card pages and compact device/group navigation. Do not document inactive settings screens.
+- Widgets are a top-level Wiki section, separate from Devices and App settings. Keep a Widgets index page and one subpage for each widget type.

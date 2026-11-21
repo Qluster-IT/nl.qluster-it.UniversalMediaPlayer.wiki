@@ -8,4 +8,6 @@
 
 Add a separate UPnP Player for each media server you want to browse.
 
-Each device has its own [settings](Devices-UPnP-Player-Settings), [Flowcards](Devices-UPnP-Player-Flowcards), and [Media player widget](Media-Player-Widget).
+Each device has its own [settings](Devices-UPnP-Player-Settings) and [Flowcards](Devices-UPnP-Player-Flowcards).
+
+Dashboard controls are documented separately under [Widgets](Widgets).
