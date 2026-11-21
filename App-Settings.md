@@ -5,9 +5,11 @@
 Open **Settings**, choose **Apps**, and select **Universal Media Player**, then choose **Configure**.
 
 ![Universal Media Player General app settings with a Manage groups shortcut](images/ump-app-settings-general-light.png)
+
 *The General page explains the speaker-group feature and provides a shortcut to manage groups.*
 
 ![Universal Media Player Speakers settings showing the Sonos announcement mode and saved speaker groups](images/ump-app-settings-speakers-light.png)
+
 *The Speakers page contains the Sonos announcement default and reusable speaker-group controls.*
 
 ## General

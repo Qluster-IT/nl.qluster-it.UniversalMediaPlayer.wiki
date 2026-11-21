@@ -9,3 +9,4 @@ Before making changes, follow `C:\Users\Qlustrator\.copilot\instructions\homey-w
 - Preserve the eight active custom card pages and compact device/group navigation. Do not document inactive settings screens.
 - Widgets are a top-level Wiki section, separate from Devices and App settings. Keep a Widgets index page and one subpage for each widget type.
 - Use concise Wiki filenames that reflect their page title and hierarchy, such as `Widgets-Media-Player.md`. Update every link when renaming and leave a forwarding page at the old name to preserve its URL.
+- Put image captions and explanatory text beneath images, not beside them. Keep the image on its own paragraph with a blank line before the text; place text beside an image only when it is small and all related text fits clearly.

@@ -83,6 +83,7 @@ If a waiting card never completes after another request starts, the newer reques
 ## Play or Previous does not work
 
 ![A saved Advanced Flow connecting UPnP Player pause and stop triggers to Sonos pause actions](images/ump-advanced-flow-pause-stop-light.png)
+
 *The saved Flow shows that pause and stop events can have separate destination actions. They do not prove that the app can confirm a speaker's playback feedback.*
 
 Start an actual file or folder through a Flow before using Play. There is no saved current file to resume on a fresh player.

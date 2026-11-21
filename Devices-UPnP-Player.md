@@ -5,6 +5,7 @@
 Contents: [Add a player](#add-a-player) · [Browse your library](#browse-your-library) · [Controls](#controls) · [What playing means](#what-playing-means)
 
 ![UPnP QlusterIT-Home device showing its artwork, playback controls, volume control, and mute controls](images/ump-upnp-device-light.png)
+
 *The UPnP Player panel can show the current track and server artwork, while playback and volume controls operate on the app's player state.*
 
 ## Add a player
