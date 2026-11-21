@@ -11,7 +11,7 @@
             - [Conditions](Devices-UPnP-Player-Flowcards-Conditions)
             - [Actions](Devices-UPnP-Player-Flowcards-Actions)
 - [Widgets](Widgets)
-    - [Media player](Media-Player-Widget)
+    - [Media player](Widgets-Media-Player)
 - [Flows](Flows)
 - [Examples](Examples)
 - [Troubleshooting](Troubleshooting)

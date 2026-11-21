@@ -6,7 +6,7 @@ Universal Media Player provides one dashboard widget for browsing a media librar
 
 | Widget | Purpose |
 | --- | --- |
-| [Media player](Media-Player-Widget) | Browse the selected UPnP library and control its playback and volume. |
+| [Media player](Widgets-Media-Player) | Browse the selected UPnP library and control its playback and volume. |
 
 Widgets are separate from devices and app settings:
 
@@ -20,6 +20,6 @@ Add a [UPnP Player](Devices-UPnP-Player) and confirm that it can browse your ser
 
 ## Next steps
 
-- [Configure the Media player widget](Media-Player-Widget)
+- [Configure the Media player widget](Widgets-Media-Player)
 - [Browse a media server](Devices-UPnP-Player)
 - [Configure reusable speaker groups](App-Settings)
