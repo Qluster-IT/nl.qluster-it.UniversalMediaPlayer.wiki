@@ -25,6 +25,8 @@ Discovery finds media **servers**, not every UPnP-capable speaker. If your speak
 
 The current source collects discovery results after about nine seconds. If the list is empty, retry once, then follow [discovery troubleshooting](Troubleshooting#my-media-server-is-not-found).
 
+Version 1.3.0 requires Homey 12.3.0 or newer.
+
 ## 4. Prepare the destination
 
 Install the Homey app for the speaker or television you want to use. Find its action that plays a file from a URL. Card names vary between player apps; an audio-clip action may behave differently from full-track playback.

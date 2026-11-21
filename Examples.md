@@ -2,7 +2,7 @@
 
 [Home](Home) > Examples
 
-Contents: [One file](#play-one-file-with-advanced-flow) · [Homey's speaker](#play-on-homeys-own-speaker) · [Older trigger Flows](#older-trigger-based-flows) · [Sound before speech](#a-sound-before-a-spoken-announcement)
+Contents: [One file](#play-one-file-with-advanced-flow) · [Homey's speaker](#play-on-homeys-own-speaker) · [Trigger Flows](#trigger-based-flows) · [Sound before speech](#a-sound-before-a-spoken-announcement)
 
 ## Before you start
 
@@ -51,20 +51,18 @@ Large split MP3 playback in Music Url Converter can continue after its action fi
 
 The integration is also described in [the developer's announcement tutorial](https://community.homey.app/t/43481) and [community advice about larger sounds](https://community.homey.app/t/47219/6).
 
-## Older trigger-based Flows
+## Trigger-based Flows
 
-The older two-Flow approach uses:
+The trigger-based two-Flow approach uses:
 
 1. A requesting Flow that selects a file or folder.
 2. A forwarding Flow with **Url trigger** in **When** and the destination's URL action in **Then**.
 
 The forwarding Flow connects **Url** to the destination's file-URL input.
 
-![Historical Homey Flow connecting the UPnP Player's Url changed trigger to a Sonos audio-clip action with the Url tag](images/url-forwarding-flow.png)
+The trigger-based two-Flow connection passes the **Url** tag from a forwarding Flow to the destination. It remains valid only when the forwarding Flow actually starts; the current trigger filter limitation can prevent it.
 
-*Developer screenshot from [the 2021 community guide](https://community.homey.app/t/43450/7). The Dutch headings mean When, And, and Then. Notice the green **Url** tag passed to Sonos. The screenshot illustrates the older trigger-based route; it does not show the recommended direct-output Advanced Flow or resolve the current trigger-filter issue. Your device names and destination card may differ.*
-
-The [current source limitation](Troubleshooting#my-url-trigger-flow-does-not-run) applies to these older Flows. If your installation does not run the forwarding Flow, there is no missing hidden setting to enable it. Use direct outputs for a first test and report the trigger issue.
+The [current source limitation](Troubleshooting#my-url-trigger-flow-does-not-run) applies to these trigger-based Flows. If your installation does not run the forwarding Flow, there is no missing hidden setting to enable it. Use direct outputs for a first test and report the trigger issue.
 
 ## A sound before a spoken announcement
 

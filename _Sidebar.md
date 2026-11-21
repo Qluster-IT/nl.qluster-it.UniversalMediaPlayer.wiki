@@ -2,6 +2,7 @@
 
 - [Home](Home)
 - [Getting started](Getting-Started)
+- [App settings](App-Settings)
 - [Devices](Devices)
     - [UPnP Player](Devices-UPnP-Player)
         - [Settings](Devices-UPnP-Player-Settings)
@@ -9,6 +10,7 @@
             - [Triggers](Devices-UPnP-Player-Flowcards-Triggers)
             - [Conditions](Devices-UPnP-Player-Flowcards-Conditions)
             - [Actions](Devices-UPnP-Player-Flowcards-Actions)
+        - [Media player widget](Media-Player-Widget)
 - [Flows](Flows)
 - [Examples](Examples)
 - [Troubleshooting](Troubleshooting)

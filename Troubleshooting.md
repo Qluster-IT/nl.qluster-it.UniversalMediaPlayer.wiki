@@ -44,7 +44,7 @@ A successful library request does not confirm playback. The app does not command
 
 ## My Url trigger Flow does not run
 
-The current 1.2.14 source registers all three device triggers with a filter that expects an extra `id` argument and matching state. The published cards expose only the device argument, and the playlist manager does not supply that matching state.
+The current source registers all three device triggers with a filter that expects an extra `id` argument and matching state. The published cards expose only the device argument, and the playlist manager does not supply that matching state.
 
 A local check of the actual listener confirms that the advertised device-only arguments do not match. This affects **Url trigger**, **Stopped**, and **Finished**. It is a source limitation, not a missing setting you should search for.
 
@@ -56,7 +56,7 @@ For a file-playback test:
 
 **Confirm the alternative:** the destination receives the URL and starts playback without a separate trigger Flow.
 
-Older trigger-based examples are retained as history with this limitation clearly marked. This manual does not change the app's runtime code; [report the trigger issue](https://github.com/Qluster-IT/nl.qluster-it.UniversalMediaPlayer/issues) if it affects your installation.
+Trigger-based examples remain available with this limitation clearly marked. This manual does not change the app's runtime code; [report the trigger issue](https://github.com/Qluster-IT/nl.qluster-it.UniversalMediaPlayer/issues) if it affects your installation.
 
 ## Finished happens too soon or files overlap
 
@@ -81,6 +81,9 @@ If a waiting card never completes after another request starts, the newer reques
 **Confirm the fix:** a small ordered test selects every intended file once. A working URL-forwarding route is still required for folder cards to play those files on a destination.
 
 ## Play or Previous does not work
+
+![A saved Advanced Flow connecting UPnP Player pause and stop triggers to Sonos pause actions](images/ump-advanced-flow-pause-stop-light.png)
+*The saved Flow shows that pause and stop events can have separate destination actions. They do not prove that the app can confirm a speaker's playback feedback.*
 
 Start an actual file or folder through a Flow before using Play. There is no saved current file to resume on a fresh player.
 

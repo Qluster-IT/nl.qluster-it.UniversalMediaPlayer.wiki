@@ -29,4 +29,4 @@ The current listener expects an additional identifier that is not a configurable
 **When:** this UPnP Player's **Url trigger**.<br>
 **Then:** your destination app's play-from-URL action, with **Url** connected to its URL field.
 
-The older developer screenshot in [the examples](Examples#older-trigger-based-flows) shows this connection. Treat it as a historical setup, not a workaround for the current filter issue.
+The earlier two-Flow connection in [the examples](Examples#trigger-based-flows) shows this route. It is not a workaround for the current filter issue.

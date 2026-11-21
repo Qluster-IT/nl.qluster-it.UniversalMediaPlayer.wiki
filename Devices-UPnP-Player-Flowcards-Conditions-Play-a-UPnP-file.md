@@ -21,7 +21,7 @@ The current [trigger-filter problem](Troubleshooting#my-url-trigger-flow-does-no
 
 If another file starts or the player is stopped during the wait, the finish timer is cleared. The waiting card may remain unfinished until Homey's own timeout; avoid overlapping requests.
 
-## Historical sound-before-speech example
+## Sound-before-speech example
 
 The developer used this condition before a waiting Google Services speech card to put a short sound before an announcement. See [the original example](https://community.homey.app/t/65651/163).
 

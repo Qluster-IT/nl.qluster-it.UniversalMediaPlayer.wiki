@@ -4,6 +4,9 @@
 
 Contents: [Add a player](#add-a-player) · [Browse your library](#browse-your-library) · [Controls](#controls) · [What playing means](#what-playing-means)
 
+![UPnP QlusterIT-Home device showing its artwork, playback controls, volume control, and mute controls](images/ump-upnp-device-light.png)
+*The UPnP Player panel can show the current track and server artwork, while playback and volume controls operate on the app's player state.*
+
 ## Add a player
 
 Choose **UPnP Player** when adding a device from Universal Media Player, then select your media server. Homey stores its IPv4 address and port in the device's **IP Address** setting.
@@ -11,6 +14,8 @@ Choose **UPnP Player** when adding a device from Universal Media Player, then se
 You select a media server here, not the speaker that will play its files. The destination is chosen separately in your playback Flow.
 
 The discovery filter currently accepts UPnP root devices advertised as `MediaServer:1`, with an HTTP location using the discovered IPv4 address and an explicit port. Other devices and differently advertised servers may not appear.
+
+The player also provides a Media player widget for dashboards. In the widget settings, choose the UPnP Player, layout, library behavior, items per page, and volume step.
 
 ## Browse your library
 

@@ -3,7 +3,7 @@
 [Home](Home) · [Google Services](App-Google-Services)
 
 Advanced Triggers is an optional way to send shared announcement requests
-to a receiving Flow. The historical announcement examples combine queued
+to a receiving Flow. Existing announcement examples combine queued
 requests, media sounds and speech; they are not a built-in media-player queue.
 
 ## Set up and test
@@ -17,5 +17,5 @@ requests, media sounds and speech; they are not a built-in media-player queue.
 
 The queue waits on Homey's Flow promises, not the real speaker.
 Read [the firmware and timing caveats](https://github.com/Qluster-IT/nl.qluster-it.AdvancedTriggers/wiki/Execution-and-Debounce).
-Use the current direct-output route rather than assuming the historical
-trigger route works; don't treat generated duration as playback feedback.
+Use the current direct-output route rather than assuming the trigger
+route works; don't treat generated duration as playback feedback.
